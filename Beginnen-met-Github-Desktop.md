@@ -1,6 +1,3 @@
-
-## Beginnen met Github Desktop
-
 Installatie: https://desktop.github.com/ en klik op "Download for Windows (64 bit)". De installatie kan normaal gezien zonder admin rechten.
 Geef de tool toegang tot je Github account. Dit lijkt NIET te werken in Internet Explorer. je kan de URL gewoon kopiëren naar Chrome of Firefox.
 
