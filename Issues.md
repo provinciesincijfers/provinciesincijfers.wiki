@@ -9,7 +9,7 @@ Voor je van start gaat, heb je een account nodig. Die kan je [hier](https://gith
 Laat iets aan Joost weten als je een account hebt gemaakt. Dan kan je extra rechten krijgen, wat werken gemakkelijker gaat. Je krijgt dan een uitnodiging.
 
 ## Issues doorzoeken
-Voor je een Issue post, kan je beter even zoeken of het probleem niet al eerder werd aangekaart. Als je naar [Issues](https://github.com/provinciesincijfers/bugsinjive/issues) gaat, krijg je standaard een overzicht van alle open issues. In het zoekvenster zie je dat dit gegenereerd wordt door de zoekterm "is:issue is:open". Hier kan je een zoekterm toevoegen. Verwijder "is:open" indien je ook wil zoeken in reeds afgesloten Issues.
+Voor je een Issue post, kan je beter even zoeken of het probleem niet al eerder werd aangekaart. Als je naar [Issues](https://github.com/provinciesincijfers/PinC-taakopvolging/issues) gaat, krijg je standaard een overzicht van alle open issues. In het zoekvenster zie je dat dit gegenereerd wordt door de zoekterm "is:issue is:open". Hier kan je een zoekterm toevoegen. Verwijder "is:open" indien je ook wil zoeken in reeds afgesloten Issues.
 Je kan op je eigen issues zoeken met "author:JouwNaam", of op issues waar je op hebt gecommentarieerd met de term "commenter:JouwNaam". Een volledig overzicht van zoekmethoden [vind je hier](https://help.github.com/articles/searching-issues-and-pull-requests/).
 
 
