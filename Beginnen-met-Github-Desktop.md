@@ -8,6 +8,8 @@ File > Clone repository
 Ga naar het tabblad "URL" en vul iets in als `https://github.com/provinciesincijfers/kadaster-post-processing/`
 Kies een handige lokale map. Ik werk zelf met `c:\github`. Let even op: soms komt je data terecht in bv `c:\github\project\project`, terwijl je gewoon c`:\github\project\` wou.
 
+Voor meer informatie, ga dan naar [deze pagina binnen JiveDocumentation](https://github.com/provinciesincijfers/JiveDocumentation/blob/master/Gebruiksaanwijzing%20JiveDocumentation.md#hoe-documenten-aanmakenuploadenbewerken-via-github-desktop) waar de vervolgstappen worden uitgelegd en geïllustreerd. 
+
 ### Tips:
 - Werken op gedeelde projecten gaat best als je een Maintainer bent. Anders kan je niet rechtsreeks bestanden verwerken en moet je complexer werken om de wijzigingen goedgekeurd te krijgen
 - Samen aan een project werken gaat best als je dezelfde mappenstructuur aanhoudt. Standaard:
